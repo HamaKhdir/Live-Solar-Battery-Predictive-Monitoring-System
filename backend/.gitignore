@@ -1,0 +1,41 @@
+# ─── DJANGO & PYTHON ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ─── ENVIRONMENT VARIABLES (CRITICAL) ─────────────────────────────────
+.env
+.env.[a-zA-Z]*
+!.env.example
+
+# ─── DATABASES ────────────────────────────────────────────────────────
+*.sqlite3
+*.sqlite3-journal
+
+# ─── STATIC & MEDIA FILES ─────────────────────────────────────────────
+staticfiles/
+media/
+downloads/
+
+# ─── OS & IDE SETTINGS ────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
